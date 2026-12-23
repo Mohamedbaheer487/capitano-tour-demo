@@ -1,0 +1,19 @@
+/* Capitano - white, ink and a signal coral, like a life ring */
+:root{--scheme:light;--bg:#ffffff;--bg2:#eef6f7;--card:#ffffff;--line:rgba(8,42,56,.12);--line2:rgba(8,42,56,.22);--tx:#062a38;--tx2:#234957;--mut:#5f7a85;--acc:#e4502e;--acc2:#e4502e;--accTx:#fff;--btn:#e4502e;--in:#fff;--glow:rgba(228,80,46,.07);--disp:'Unbounded',sans-serif;--dispAr:'Changa',sans-serif;--dispW:600;--r:18px;--rb:999px;--bqShade:rgba(2,30,42,.4)}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] .sr-h h3{letter-spacing:-.045em}
+html[lang=en] .hero.h-center h1{font-size:clamp(44px,7.2vw,112px)}
+html[lang=en] .head h2{font-size:clamp(26px,3.3vw,46px)}html[lang=en] .sr-h h3{font-size:clamp(20px,2.7vw,36px)}
+.hero.cine .hero-media:after{background:linear-gradient(180deg,rgba(2,30,42,.5),rgba(2,30,42,.12) 40%,rgba(2,30,42,.62))!important}
+.hero em{color:#ffb39c}.hero.cine .kick,.hero.cine .stats b{color:#fff}
+.marquee{background:#062a38;border:0}.mq div{color:#fff}
+.foot{background:#062a38;color:#fff}.foot .soc,.foot .brand small{color:#bcd5dc}.foot .call{color:#ffb39c}.demo{color:#8fb0ba}
+.ct-g{display:grid;grid-template-columns:1.1fr .8fr 1fr;gap:22px;margin-top:22px;align-items:stretch}
+.ct-v{min-height:540px;position:relative}.ct-v>*:first-child{position:absolute;inset:0}.ct-v:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(0deg,rgba(2,30,42,.8),transparent)}
+.ct-t{font:600 15px var(--en);background:var(--acc);padding:6px 12px;border-radius:99px;text-shadow:none}
+.ct-l{list-style:none;display:grid;position:relative}
+.ct-l li{position:relative;padding-inline-start:26px;display:grid}.ct-l li:before{content:"";position:absolute;inset-inline-start:7px;top:0;bottom:0;width:2px;background:var(--line2)}.ct-l li:first-child:before{top:50%}.ct-l li:last-child:before{bottom:50%}
+.ct-l button{display:grid;gap:2px;align-content:center;text-align:start;padding:12px 14px;border-radius:14px;transition:.2s;position:relative}
+.ct-l button:before{content:"";position:absolute;inset-inline-start:-26px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--bg2);border:2px solid var(--mut);transition:.2s}
+.ct-l button b{font:600 14px var(--en);color:var(--acc);text-align:start}.ct-l button span{font-weight:600;font-size:15.5px;line-height:1.35}
+.ct-l button.on{background:var(--card);box-shadow:0 10px 30px -14px rgba(8,42,56,.35)}.ct-l button.on:before,.ct-l button.was:before{background:var(--acc);border-color:var(--acc)}
+@media (max-width:1000px){.ct-g{grid-template-columns:1fr}.ct-v{min-height:420px}}
